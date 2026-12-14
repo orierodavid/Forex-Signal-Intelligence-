@@ -10,28 +10,28 @@
   },
   "evidence": {
     "AUDUSD|TREND_DOWN": {
-      "expectancy_r": 0.326923,
-      "profit_factor": 1.586207,
+      "expectancy_r": 0.344828,
+      "profit_factor": 1.625,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 208,
-      "win_rate": 44.2308
+      "trades": 203,
+      "win_rate": 44.8276
     },
     "EURUSD|TREND_DOWN": {
-      "expectancy_r": 0.357143,
-      "profit_factor": 1.652174,
+      "expectancy_r": 0.369565,
+      "profit_factor": 1.68,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 84,
-      "win_rate": 45.2381
+      "trades": 92,
+      "win_rate": 45.6522
     },
     "NZDUSD|TREND_DOWN": {
-      "expectancy_r": 0.110497,
-      "profit_factor": 1.175439,
+      "expectancy_r": 0.104396,
+      "profit_factor": 1.165217,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 181,
-      "win_rate": 37.0166
+      "trades": 182,
+      "win_rate": 36.8132
     },
     "USDCAD|TREND_UP": {
       "expectancy_r": 0.342105,
@@ -42,28 +42,28 @@
       "win_rate": 44.7368
     },
     "USDCHF|TREND_UP": {
-      "expectancy_r": 0.120253,
-      "profit_factor": 1.191919,
+      "expectancy_r": 0.237288,
+      "profit_factor": 1.403846,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 158,
-      "win_rate": 37.3418
+      "trades": 177,
+      "win_rate": 41.2429
     },
     "XAUUSD|TREND_DOWN": {
-      "expectancy_r": 0.127563,
-      "profit_factor": 1.20438,
+      "expectancy_r": 0.123318,
+      "profit_factor": 1.197133,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 439,
-      "win_rate": 37.5854
+      "trades": 446,
+      "win_rate": 37.4439
     },
     "XAUUSD|TREND_UP": {
-      "expectancy_r": 0.301887,
-      "profit_factor": 1.533333,
+      "expectancy_r": 0.273585,
+      "profit_factor": 1.47541,
       "selector": "ADAPTIVE",
       "strategy": "MOMENTUM_CONTINUATION",
       "trades": 106,
-      "win_rate": 43.3962
+      "win_rate": 42.4528
     }
   },
   "min_expectancy_r": 0.0,
