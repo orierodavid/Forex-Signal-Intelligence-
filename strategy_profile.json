@@ -10,60 +10,60 @@
   },
   "evidence": {
     "AUDUSD|TREND_DOWN": {
-      "expectancy_r": 0.342857,
-      "profit_factor": 1.62069,
+      "expectancy_r": 0.396313,
+      "profit_factor": 1.741379,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 210,
-      "win_rate": 44.7619
+      "trades": 217,
+      "win_rate": 46.5438
     },
     "EURUSD|TREND_DOWN": {
-      "expectancy_r": 0.421053,
-      "profit_factor": 1.8,
+      "expectancy_r": 0.5,
+      "profit_factor": 2.0,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 95,
-      "win_rate": 47.3684
+      "trades": 92,
+      "win_rate": 50.0
     },
     "NZDUSD|TREND_DOWN": {
-      "expectancy_r": 0.114754,
-      "profit_factor": 1.182609,
+      "expectancy_r": 0.127072,
+      "profit_factor": 1.20354,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 183,
-      "win_rate": 37.1585
+      "trades": 181,
+      "win_rate": 37.5691
     },
     "USDCAD|TREND_UP": {
-      "expectancy_r": 0.378378,
-      "profit_factor": 1.7,
+      "expectancy_r": 0.461538,
+      "profit_factor": 1.9,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 37,
-      "win_rate": 45.9459
+      "trades": 39,
+      "win_rate": 48.7179
     },
     "USDCHF|TREND_UP": {
-      "expectancy_r": 0.273256,
-      "profit_factor": 1.474747,
+      "expectancy_r": 0.33526,
+      "profit_factor": 1.604167,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 172,
-      "win_rate": 42.4419
+      "trades": 173,
+      "win_rate": 44.5087
     },
     "XAUUSD|TREND_DOWN": {
-      "expectancy_r": 0.138889,
-      "profit_factor": 1.223881,
+      "expectancy_r": 0.172727,
+      "profit_factor": 1.283582,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 432,
-      "win_rate": 37.963
+      "trades": 440,
+      "win_rate": 39.0909
     },
     "XAUUSD|TREND_UP": {
-      "expectancy_r": 0.285714,
-      "profit_factor": 1.5,
+      "expectancy_r": 0.300885,
+      "profit_factor": 1.53125,
       "selector": "ADAPTIVE",
       "strategy": "MOMENTUM_CONTINUATION",
-      "trades": 119,
-      "win_rate": 42.8571
+      "trades": 113,
+      "win_rate": 43.3628
     }
   },
   "min_expectancy_r": 0.0,
