@@ -4,57 +4,57 @@
     "EURUSD|TREND_DOWN": "BREAKOUT_RETEST",
     "USDCAD|TREND_UP": "BREAKOUT_RETEST",
     "USDCHF|TREND_UP": "BREAKOUT_RETEST",
-    "XAUUSD|TREND_DOWN": "BREAKOUT_RETEST",
+    "XAUUSD|TREND_DOWN": "MOMENTUM_CONTINUATION",
     "XAUUSD|TREND_UP": "MOMENTUM_CONTINUATION"
   },
   "evidence": {
     "AUDUSD|TREND_DOWN": {
-      "expectancy_r": 0.296875,
-      "profit_factor": 1.522936,
+      "expectancy_r": 0.305699,
+      "profit_factor": 1.541284,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 192,
-      "win_rate": 43.2292
+      "trades": 193,
+      "win_rate": 43.5233
     },
     "EURUSD|TREND_DOWN": {
-      "expectancy_r": 0.29,
-      "profit_factor": 1.508772,
+      "expectancy_r": 0.264706,
+      "profit_factor": 1.457627,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 100,
-      "win_rate": 43.0
+      "trades": 102,
+      "win_rate": 42.1569
     },
     "USDCAD|TREND_UP": {
-      "expectancy_r": 0.317073,
-      "profit_factor": 1.565217,
+      "expectancy_r": 0.421053,
+      "profit_factor": 1.8,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 41,
-      "win_rate": 43.9024
+      "trades": 38,
+      "win_rate": 47.3684
     },
     "USDCHF|TREND_UP": {
-      "expectancy_r": 0.407407,
-      "profit_factor": 1.767442,
+      "expectancy_r": 0.416149,
+      "profit_factor": 1.788235,
       "selector": "ADAPTIVE",
       "strategy": "BREAKOUT_RETEST",
-      "trades": 162,
-      "win_rate": 46.9136
+      "trades": 161,
+      "win_rate": 47.205
     },
     "XAUUSD|TREND_DOWN": {
-      "expectancy_r": 0.208054,
-      "profit_factor": 1.348315,
-      "selector": "ADAPTIVE",
-      "strategy": "BREAKOUT_RETEST",
-      "trades": 447,
-      "win_rate": 40.2685
-    },
-    "XAUUSD|TREND_UP": {
-      "expectancy_r": 0.282258,
-      "profit_factor": 1.492958,
+      "expectancy_r": 0.263158,
+      "profit_factor": 1.454545,
       "selector": "ADAPTIVE",
       "strategy": "MOMENTUM_CONTINUATION",
-      "trades": 124,
-      "win_rate": 42.7419
+      "trades": 95,
+      "win_rate": 42.1053
+    },
+    "XAUUSD|TREND_UP": {
+      "expectancy_r": 0.275,
+      "profit_factor": 1.478261,
+      "selector": "ADAPTIVE",
+      "strategy": "MOMENTUM_CONTINUATION",
+      "trades": 120,
+      "win_rate": 42.5
     }
   },
   "min_expectancy_r": 0.0,
